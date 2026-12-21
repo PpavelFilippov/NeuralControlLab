@@ -1,0 +1,15 @@
+{
+ "file": "fpn1280.onnx",
+ "images": [
+  "q43a",
+  "u26a",
+  "fresh_b12d",
+  "s91a",
+  "y30c",
+  "19s14c",
+  "old1893",
+  "67s7a"
+ ],
+ "max_abs_score_error": 8.940696716308594e-07,
+ "side": 1280
+}

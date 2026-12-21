@@ -1,0 +1,15 @@
+{
+ "file": "fpn800.onnx",
+ "images": [
+  "q43a",
+  "u26a",
+  "fresh_b12d",
+  "s91a",
+  "y30c",
+  "19s14c",
+  "old1893",
+  "67s7a"
+ ],
+ "max_abs_score_error": 9.238719940185547e-07,
+ "side": 800
+}

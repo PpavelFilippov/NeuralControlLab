@@ -1,0 +1,110 @@
+[
+ {
+  "id": "84s10a",
+  "path": "more/84s10a.jpg",
+  "frame": "hydraulic",
+  "drive": "pneumatic",
+  "final": "pneumatic",
+  "margin": 0.40945174561150766,
+  "count": 1
+ },
+ {
+  "id": "40s12b",
+  "path": "more/40s12b.jpg",
+  "frame": "hydraulic",
+  "drive": "",
+  "final": "hydraulic",
+  "margin": -1.937623406273742,
+  "count": 0
+ },
+ {
+  "id": "86s6b",
+  "path": "more/86s6b.jpg",
+  "frame": "pneumatic",
+  "drive": "pneumatic",
+  "final": "pneumatic",
+  "margin": 2.6027782788543514,
+  "count": 3
+ },
+ {
+  "id": "49s0c",
+  "path": "more/49s0c.jpg",
+  "frame": "hydraulic",
+  "drive": "pneumatic",
+  "final": "hydraulic",
+  "margin": -1.081669430086415,
+  "count": 1
+ },
+ {
+  "id": "84s10d",
+  "path": "more/84s10d.jpg",
+  "frame": "pneumatic",
+  "drive": "pneumatic",
+  "final": "pneumatic",
+  "margin": 1.0757385803221888,
+  "count": 1
+ },
+ {
+  "id": "7s13a",
+  "path": "more/7s13a.jpg",
+  "frame": "hydraulic",
+  "drive": "",
+  "final": "hydraulic",
+  "margin": -1.5628056201975722,
+  "count": 0
+ },
+ {
+  "id": "116s14a",
+  "path": "more/116s14a.jpg",
+  "frame": "pneumatic",
+  "drive": "pneumatic",
+  "final": "pneumatic",
+  "margin": 1.6839477570924164,
+  "count": 2
+ },
+ {
+  "id": "145s11c",
+  "path": "more/145s11c.jpg",
+  "frame": "pneumatic",
+  "drive": "pneumatic",
+  "final": "pneumatic",
+  "margin": 1.1546568035565896,
+  "count": 1
+ },
+ {
+  "id": "86s13a",
+  "path": "more/86s13a.jpg",
+  "frame": "hydraulic",
+  "drive": "",
+  "final": "hydraulic",
+  "margin": -0.388354414975359,
+  "count": 0
+ },
+ {
+  "id": "137s4a",
+  "path": "more/137s4a.jpg",
+  "frame": "hydraulic",
+  "drive": "",
+  "final": "hydraulic",
+  "margin": -0.009187352179977612,
+  "count": 0
+ },
+ {
+  "id": "42s5a",
+  "path": "more/42s5a.jpg",
+  "frame": "pneumatic",
+  "drive": "",
+  "final": "pneumatic",
+  "margin": 2.6466624568417387,
+  "count": 0
+ },
+ {
+  "id": "34s1a",
+  "path": "more/34s1a.jpg",
+  "frame": "hydraulic",
+  "drive": "hydraulic",
+  "final": "hydraulic",
+  "margin": -0.20013739798900917,
+  "count": 1
+ }
+]

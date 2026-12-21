@@ -1,0 +1,14 @@
+﻿sample,images,gt,tp,fp,found_images,false_negative_images,small_gt,small_tp,large_gt,large_tp,raw_proposal_near,extra_hits_if_shown,extra_false_if_shown
+blind,91,26,7,6,6,4,4,0,22,7,19,6,54
+blind_scene,59,26,7,5,6,4,4,0,22,7,19,6,42
+blind_product,32,0,0,1,0,0,0,0,0,0,0,0,12
+test,79,25,9,9,7,5,17,2,8,7,18,3,62
+field,30,19,4,5,3,4,15,0,4,4,12,2,17
+challenge,29,66,30,13,18,11,31,7,35,23,47,5,35
+challenge_scene,17,44,11,6,7,10,24,2,20,9,25,3,27
+supplement,26,8,7,1,4,0,3,2,5,5,8,1,13
+dev_installed,59,51,35,10,25,6,20,9,31,26,47,5,45
+dev_machine,35,10,7,1,5,2,0,0,10,7,10,2,12
+dev_mounted,24,41,28,9,20,4,20,9,21,19,37,3,33
+dev_component,18,29,25,3,16,2,0,0,29,25,29,1,9
+component,40,53,37,16,29,11,0,0,53,37,52,8,27

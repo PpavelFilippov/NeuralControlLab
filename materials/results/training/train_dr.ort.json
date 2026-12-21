@@ -1,0 +1,1922 @@
+[
+ {
+  "id": "q43a",
+  "group": "quars",
+  "domain": "machine",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.09,
+   0.48,
+   0.16,
+   0.7
+  ],
+  "xyxy": [
+   62,
+   212,
+   138,
+   355
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "q43a",
+  "group": "quars",
+  "domain": "machine",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.47,
+   0.5,
+   0.55,
+   0.73
+  ],
+  "xyxy": [
+   365,
+   221,
+   451,
+   370
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 1,
+  "iou": 1.0
+ },
+ {
+  "id": "q43c",
+  "group": "quars",
+  "domain": "machine",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.39,
+   0.56,
+   0.56,
+   0.93
+  ],
+  "xyxy": [
+   288,
+   297,
+   472,
+   597
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "r29c",
+  "group": "guarneri",
+  "domain": "machine",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.59,
+   0.56,
+   0.7,
+   0.76
+  ],
+  "xyxy": [
+   228,
+   158,
+   287,
+   239
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "r35f",
+  "group": "guarneri",
+  "domain": "machine",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.48,
+   0.59,
+   0.57,
+   0.75
+  ],
+  "xyxy": [
+   185,
+   168,
+   234,
+   233
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "fresh_a4a",
+  "group": "unuo",
+  "domain": "machine",
+  "split": "fresh",
+  "source": "annotation",
+  "box": [
+   0.28,
+   0.1,
+   0.42,
+   0.19
+  ],
+  "xyxy": [
+   143,
+   42,
+   249,
+   103
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "fresh_a4a",
+  "group": "unuo",
+  "domain": "machine",
+  "split": "fresh",
+  "source": "annotation",
+  "box": [
+   0.58,
+   0.09,
+   0.74,
+   0.19
+  ],
+  "xyxy": [
+   309,
+   36,
+   430,
+   104
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 1,
+  "iou": 1.0
+ },
+ {
+  "id": "fresh_a4c",
+  "group": "unuo",
+  "domain": "machine",
+  "split": "fresh",
+  "source": "annotation",
+  "box": [
+   0.19,
+   0.03,
+   0.54,
+   0.24
+  ],
+  "xyxy": [
+   72,
+   0,
+   337,
+   142
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "fresh_g11b",
+  "group": "stainrx",
+  "domain": "machine",
+  "split": "fresh",
+  "source": "annotation",
+  "box": [
+   0.35,
+   0.08,
+   0.49,
+   0.22
+  ],
+  "xyxy": [
+   213,
+   28,
+   337,
+   121
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "fresh_g11b",
+  "group": "stainrx",
+  "domain": "machine",
+  "split": "fresh",
+  "source": "annotation",
+  "box": [
+   0.74,
+   0.08,
+   0.87,
+   0.22
+  ],
+  "xyxy": [
+   469,
+   28,
+   584,
+   121
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 1,
+  "iou": 1.0
+ },
+ {
+  "id": "s30a",
+  "group": "airbellows",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.0,
+   0.0,
+   0.8,
+   1.0
+  ],
+  "xyxy": [
+   0,
+   0,
+   1600,
+   900
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "s30c",
+  "group": "airbellows",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.0,
+   0.0,
+   0.6,
+   1.0
+  ],
+  "xyxy": [
+   0,
+   0,
+   829,
+   576
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "s30c",
+  "group": "airbellows",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.57,
+   0.58,
+   1.0,
+   1.0
+  ],
+  "xyxy": [
+   430,
+   249,
+   1024,
+   576
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 1,
+  "iou": 1.0
+ },
+ {
+  "id": "s79b",
+  "group": "repairaus",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.04,
+   0.42,
+   0.92,
+   0.76
+  ],
+  "xyxy": [
+   0,
+   64,
+   1080,
+   720
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "s79d",
+  "group": "repairaus",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.05,
+   0.32,
+   0.91,
+   0.68
+  ],
+  "xyxy": [
+   0,
+   40,
+   1080,
+   681
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "s91a",
+  "group": "select",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.02,
+   0.0,
+   0.99,
+   1.0
+  ],
+  "xyxy": [
+   0,
+   0,
+   1000,
+   812
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "s91c",
+  "group": "select",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.03,
+   0.03,
+   0.99,
+   0.91
+  ],
+  "xyxy": [
+   0,
+   0,
+   400,
+   264
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "s91d",
+  "group": "select",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.03,
+   0.02,
+   0.99,
+   0.92
+  ],
+  "xyxy": [
+   0,
+   0,
+   400,
+   356
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "v59a",
+  "group": "rahix",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.39,
+   0.37,
+   0.85,
+   0.58
+  ],
+  "xyxy": [
+   294,
+   148,
+   885,
+   450
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "v59d",
+  "group": "rahix",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.29,
+   0.0,
+   0.98,
+   0.41
+  ],
+  "xyxy": [
+   123,
+   0,
+   1800,
+   857
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "v59d",
+  "group": "rahix",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.08,
+   0.14,
+   0.32,
+   0.31
+  ],
+  "xyxy": [
+   68,
+   135,
+   651,
+   433
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 1,
+  "iou": 1.0
+ },
+ {
+  "id": "v59d",
+  "group": "rahix",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.06,
+   0.34,
+   0.25,
+   0.54
+  ],
+  "xyxy": [
+   48,
+   385,
+   510,
+   726
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 2,
+  "iou": 1.0
+ },
+ {
+  "id": "v59d",
+  "group": "rahix",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.34,
+   0.32,
+   0.58,
+   0.56
+  ],
+  "xyxy": [
+   536,
+   351,
+   1119,
+   760
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 3,
+  "iou": 1.0
+ },
+ {
+  "id": "v59d",
+  "group": "rahix",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.51,
+   0.49,
+   0.94,
+   0.66
+  ],
+  "xyxy": [
+   755,
+   459,
+   1800,
+   993
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 4,
+  "iou": 1.0
+ },
+ {
+  "id": "v59d",
+  "group": "rahix",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.05,
+   0.71,
+   0.79,
+   0.98
+  ],
+  "xyxy": [
+   0,
+   344,
+   1798,
+   1263
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 5,
+  "iou": 1.0
+ },
+ {
+  "id": "v59f",
+  "group": "rahix",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.08,
+   0.14,
+   0.92,
+   0.9
+  ],
+  "xyxy": [
+   0,
+   0,
+   1800,
+   1004
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "y24e",
+  "group": "anstell",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.0,
+   0.14,
+   1.0,
+   0.99
+  ],
+  "xyxy": [
+   0,
+   0,
+   1024,
+   768
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "y24f",
+  "group": "anstell",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.0,
+   0.22,
+   0.51,
+   0.69
+  ],
+  "xyxy": [
+   0,
+   106,
+   705,
+   593
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "y24f",
+  "group": "anstell",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.26,
+   0.21,
+   0.74,
+   0.73
+  ],
+  "xyxy": [
+   180,
+   91,
+   844,
+   630
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 1,
+  "iou": 1.0
+ },
+ {
+  "id": "y24f",
+  "group": "anstell",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.49,
+   0.25,
+   0.88,
+   0.91
+  ],
+  "xyxy": [
+   432,
+   84,
+   971,
+   768
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 2,
+  "iou": 1.0
+ },
+ {
+  "id": "y30b",
+  "group": "hsrr",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.09,
+   0.09,
+   0.24,
+   0.94
+  ],
+  "xyxy": [
+   0,
+   0,
+   389,
+   664
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "y30b",
+  "group": "hsrr",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.29,
+   0.11,
+   0.48,
+   0.95
+  ],
+  "xyxy": [
+   192,
+   0,
+   577,
+   664
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 1,
+  "iou": 1.0
+ },
+ {
+  "id": "y30b",
+  "group": "hsrr",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.55,
+   0.13,
+   0.7,
+   0.94
+  ],
+  "xyxy": [
+   440,
+   0,
+   811,
+   664
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 2,
+  "iou": 1.0
+ },
+ {
+  "id": "y30b",
+  "group": "hsrr",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.79,
+   0.32,
+   0.91,
+   0.92
+  ],
+  "xyxy": [
+   713,
+   126,
+   988,
+   664
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 3,
+  "iou": 1.0
+ },
+ {
+  "id": "y30c",
+  "group": "hsrr",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.17,
+   0.31,
+   0.66,
+   0.77
+  ],
+  "xyxy": [
+   32,
+   58,
+   280,
+   213
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "y30e",
+  "group": "hsrr",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.04,
+   0.26,
+   0.94,
+   0.63
+  ],
+  "xyxy": [
+   0,
+   0,
+   375,
+   233
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "y53b",
+  "group": "blp",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.21,
+   0.28,
+   0.82,
+   0.8
+  ],
+  "xyxy": [
+   82,
+   151,
+   741,
+   713
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "y53e",
+  "group": "blp",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.07,
+   0.34,
+   0.93,
+   0.66
+  ],
+  "xyxy": [
+   0,
+   156,
+   768,
+   612
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "y53f",
+  "group": "blp",
+  "domain": "component",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.09,
+   0.34,
+   0.88,
+   0.67
+  ],
+  "xyxy": [
+   0,
+   178,
+   768,
+   597
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "17s11c",
+  "group": "ext_21a40c88f0",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.17,
+   0.28,
+   0.21,
+   0.45
+  ],
+  "xyxy": [
+   69,
+   96,
+   114,
+   184
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "17s11c",
+  "group": "ext_21a40c88f0",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.28,
+   0.27,
+   0.32,
+   0.45
+  ],
+  "xyxy": [
+   120,
+   92,
+   168,
+   185
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 1,
+  "iou": 1.0
+ },
+ {
+  "id": "17s11c",
+  "group": "ext_21a40c88f0",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.54,
+   0.24,
+   0.59,
+   0.43
+  ],
+  "xyxy": [
+   246,
+   80,
+   296,
+   178
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 2,
+  "iou": 1.0
+ },
+ {
+  "id": "17s12b",
+  "group": "ext_ef99ec998e",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.49,
+   0.29,
+   0.61,
+   0.36
+  ],
+  "xyxy": [
+   324,
+   140,
+   436,
+   197
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "17s12b",
+  "group": "ext_ef99ec998e",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.49,
+   0.36,
+   0.61,
+   0.44
+  ],
+  "xyxy": [
+   324,
+   178,
+   436,
+   235
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 1,
+  "iou": 1.0
+ },
+ {
+  "id": "17s12b",
+  "group": "ext_ef99ec998e",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.61,
+   0.15,
+   0.67,
+   0.28
+  ],
+  "xyxy": [
+   414,
+   66,
+   470,
+   157
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 2,
+  "iou": 1.0
+ },
+ {
+  "id": "17s12b",
+  "group": "ext_ef99ec998e",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.73,
+   0.14,
+   0.79,
+   0.27
+  ],
+  "xyxy": [
+   496,
+   60,
+   552,
+   151
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 3,
+  "iou": 1.0
+ },
+ {
+  "id": "18s9c",
+  "group": "ext_2069650b9b",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.44,
+   0.03,
+   0.61,
+   0.35
+  ],
+  "xyxy": [
+   410,
+   0,
+   639,
+   391
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "19s14b",
+  "group": "ext_1e792667e5",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.43,
+   0.12,
+   0.5,
+   0.24
+  ],
+  "xyxy": [
+   428,
+   158,
+   560,
+   417
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "19s14c",
+  "group": "ext_1e792667e5",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.5,
+   0.17,
+   0.58,
+   0.55
+  ],
+  "xyxy": [
+   724,
+   110,
+   1003,
+   655
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "25s14b",
+  "group": "ext_22f2c76401",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.49,
+   0.22,
+   0.76,
+   0.45
+  ],
+  "xyxy": [
+   302,
+   184,
+   551,
+   502
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "25s14e",
+  "group": "ext_22f2c76401",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.26,
+   0.37,
+   0.35,
+   0.44
+  ],
+  "xyxy": [
+   250,
+   244,
+   374,
+   309
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "25s14e",
+  "group": "ext_22f2c76401",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.51,
+   0.3,
+   0.62,
+   0.42
+  ],
+  "xyxy": [
+   503,
+   190,
+   655,
+   301
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 1,
+  "iou": 1.0
+ },
+ {
+  "id": "25s14f",
+  "group": "ext_22f2c76401",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.46,
+   0.3,
+   0.54,
+   0.38
+  ],
+  "xyxy": [
+   456,
+   195,
+   567,
+   269
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "25s14f",
+  "group": "ext_22f2c76401",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.71,
+   0.18,
+   0.8,
+   0.29
+  ],
+  "xyxy": [
+   711,
+   110,
+   835,
+   211
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 1,
+  "iou": 1.0
+ },
+ {
+  "id": "25s14g",
+  "group": "ext_22f2c76401",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.34,
+   0.13,
+   0.4,
+   0.22
+  ],
+  "xyxy": [
+   337,
+   78,
+   420,
+   161
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "25s14g",
+  "group": "ext_22f2c76401",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.74,
+   0.23,
+   0.81,
+   0.31
+  ],
+  "xyxy": [
+   745,
+   147,
+   842,
+   221
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 1,
+  "iou": 1.0
+ },
+ {
+  "id": "old920",
+  "group": "ext_3e167290ed",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.18,
+   0.02,
+   0.25,
+   0.16
+  ],
+  "xyxy": [
+   84,
+   0,
+   131,
+   87
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "old920",
+  "group": "ext_3e167290ed",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.41,
+   0.11,
+   0.46,
+   0.22
+  ],
+  "xyxy": [
+   200,
+   42,
+   235,
+   111
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 1,
+  "iou": 1.0
+ },
+ {
+  "id": "old918",
+  "group": "ext_3e167290ed",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.32,
+   0.17,
+   0.37,
+   0.23
+  ],
+  "xyxy": [
+   156,
+   80,
+   190,
+   120
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "old918",
+  "group": "ext_3e167290ed",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.61,
+   0.16,
+   0.66,
+   0.23
+  ],
+  "xyxy": [
+   300,
+   74,
+   334,
+   121
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 1,
+  "iou": 1.0
+ },
+ {
+  "id": "old922",
+  "group": "ext_3e167290ed",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.16,
+   0.04,
+   0.21,
+   0.29
+  ],
+  "xyxy": [
+   60,
+   0,
+   125,
+   127
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "old922",
+  "group": "ext_3e167290ed",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.43,
+   0.06,
+   0.48,
+   0.29
+  ],
+  "xyxy": [
+   197,
+   8,
+   257,
+   124
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 1,
+  "iou": 1.0
+ },
+ {
+  "id": "old921",
+  "group": "ext_3e167290ed",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.32,
+   0.0,
+   0.54,
+   0.36
+  ],
+  "xyxy": [
+   141,
+   0,
+   290,
+   243
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "old1893",
+  "group": "ext_d2f4eddcd6",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.25,
+   0.2,
+   0.29,
+   0.35
+  ],
+  "xyxy": [
+   212,
+   104,
+   274,
+   225
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "old1893",
+  "group": "ext_d2f4eddcd6",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.66,
+   0.22,
+   0.7,
+   0.41
+  ],
+  "xyxy": [
+   573,
+   112,
+   651,
+   265
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 1,
+  "iou": 1.0
+ },
+ {
+  "id": "58s3c",
+  "group": "ext_098649ab83",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.44,
+   0.24,
+   0.7,
+   0.49
+  ],
+  "xyxy": [
+   142,
+   94,
+   268,
+   256
+  ],
+  "score": 1.0,
+  "tag": "?",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "58s3g",
+  "group": "ext_098649ab83",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.34,
+   0.3,
+   0.55,
+   0.51
+  ],
+  "xyxy": [
+   109,
+   126,
+   211,
+   262
+  ],
+  "score": 1.0,
+  "tag": "?",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "61s1a",
+  "group": "ext_7534bd6c97",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.28,
+   0.0,
+   0.62,
+   0.89
+  ],
+  "xyxy": [
+   264,
+   0,
+   815,
+   630
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "61s1b",
+  "group": "ext_7534bd6c97",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.28,
+   0.3,
+   0.62,
+   0.65
+  ],
+  "xyxy": [
+   273,
+   394,
+   841,
+   1174
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "61s5d",
+  "group": "ext_45f61f9f64",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.49,
+   0.23,
+   0.74,
+   0.35
+  ],
+  "xyxy": [
+   223,
+   73,
+   392,
+   159
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "63s2f",
+  "group": "ext_b065e2ef72",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.45,
+   0.1,
+   0.56,
+   0.76
+  ],
+  "xyxy": [
+   531,
+   0,
+   1135,
+   1181
+  ],
+  "score": 1.0,
+  "tag": "P",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "66s15e",
+  "group": "ext_9c4d914d8e",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.36,
+   0.16,
+   0.65,
+   0.84
+  ],
+  "xyxy": [
+   165,
+   12,
+   373,
+   286
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "66s15f",
+  "group": "ext_9c4d914d8e",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.27,
+   0.28,
+   0.49,
+   0.77
+  ],
+  "xyxy": [
+   119,
+   57,
+   273,
+   249
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "66s15f",
+  "group": "ext_9c4d914d8e",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.55,
+   0.28,
+   0.76,
+   0.77
+  ],
+  "xyxy": [
+   265,
+   57,
+   412,
+   249
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 1,
+  "iou": 1.0
+ },
+ {
+  "id": "67s7a",
+  "group": "ext_353a907ec4",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.36,
+   0.45,
+   0.42,
+   0.63
+  ],
+  "xyxy": [
+   352,
+   321,
+   447,
+   508
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "67s7a",
+  "group": "ext_353a907ec4",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.6,
+   0.45,
+   0.65,
+   0.63
+  ],
+  "xyxy": [
+   592,
+   321,
+   687,
+   508
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 1,
+  "iou": 1.0
+ },
+ {
+  "id": "67s7e",
+  "group": "ext_353a907ec4",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.13,
+   0.01,
+   0.25,
+   0.41
+  ],
+  "xyxy": [
+   89,
+   0,
+   301,
+   415
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 0,
+  "iou": 1.0
+ },
+ {
+  "id": "67s7e",
+  "group": "ext_353a907ec4",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.36,
+   0.06,
+   0.46,
+   0.29
+  ],
+  "xyxy": [
+   351,
+   15,
+   489,
+   253
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 1,
+  "iou": 1.0
+ },
+ {
+  "id": "67s7e",
+  "group": "ext_353a907ec4",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.57,
+   0.19,
+   0.71,
+   0.71
+  ],
+  "xyxy": [
+   517,
+   76,
+   793,
+   615
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 2,
+  "iou": 1.0
+ },
+ {
+  "id": "67s7e",
+  "group": "ext_353a907ec4",
+  "domain": "mounted",
+  "split": "val",
+  "source": "annotation",
+  "box": [
+   0.76,
+   0.21,
+   0.88,
+   0.55
+  ],
+  "xyxy": [
+   750,
+   115,
+   930,
+   468
+  ],
+  "score": 1.0,
+  "tag": "H",
+  "target": 1,
+  "index": 3,
+  "iou": 1.0
+ }
+]

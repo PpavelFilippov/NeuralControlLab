@@ -1,0 +1,24 @@
+{
+ "protocol": "b6042e86a964e018d6f12b71e5d07ad4a2258128cead94faf556bc67352600d7",
+ "image": "116s14a",
+ "jpeg": "9f39928616fd4cf9d860779e36c0da6694680240672b7b5ee0378678f9d3e86a",
+ "failure": "Исключение при первом вызове видеоускорителя создано программно. Повтор и следующий кадр рассчитаны реальной моделью CPU.",
+ "attempts": 1,
+ "next_uses_cpu": true,
+ "results": [
+  {
+   "image": "flipped",
+   "directml": "pneumatic",
+   "cpu": "pneumatic",
+   "cpu_seconds": 23.828,
+   "abs_difference": 1.0410881632116897e-05
+  },
+  {
+   "image": "original",
+   "directml": "pneumatic",
+   "cpu": "pneumatic",
+   "cpu_seconds": 22.578,
+   "abs_difference": 1.0329933084252119e-05
+  }
+ ]
+}

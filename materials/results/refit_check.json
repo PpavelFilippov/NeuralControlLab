@@ -1,0 +1,11 @@
+{
+ "n": 557,
+ "frame_max_abs": 0.0,
+ "drive_n": 80,
+ "check_max_abs": 0.0,
+ "kernel_max_abs": 0.0,
+ "experimental_contrast_max_abs": 0.6980140209197998,
+ "frame_label_mismatch": 0,
+ "drive_label_mismatch": 0,
+ "base_protocol": "b6042e86a964e018d6f12b71e5d07ad4a2258128cead94faf556bc67352600d7"
+}

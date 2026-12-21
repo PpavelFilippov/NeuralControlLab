@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="630" viewBox="0 0 1380 630" role="img">
+<title>В каких случаях модель путает классы</title>
+<desc>Основной тест  ·  116 изображений из 50 серий  ·  по 58 изображений каждого класса</desc>
+<rect x="0" y="0" width="1380" height="630" rx="0" fill="#ffffff"/>
+<rect x="40" y="34" width="8" height="66" rx="3" fill="#006c58"/>
+<text x="66" y="62" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#183248" font-weight="700">В каких случаях модель путает классы</text>
+<text x="66" y="96" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#526879" font-weight="400">Основной тест  ·  116 изображений из 50 серий  ·  по 58 изображений каждого класса</text>
+<text x="1340" y="56" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#006c58" font-weight="700">RollScope  /  02</text>
+<rect x="40" y="135" width="417" height="66" rx="9" fill="#103244"/>
+<text x="57" y="176" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#ffffff" font-weight="600">Прежний автовыбор</text>
+<text x="440" y="176" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#ffffff" font-weight="700">73,3%</text>
+<text x="50" y="236" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#526879" font-weight="400">Эталон</text>
+<text x="239" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#183248" font-weight="600">Ответ П</text>
+<text x="385" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#183248" font-weight="600">Ответ Г</text>
+<text x="46" y="308" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#183248" font-weight="600">Пневматика</text>
+<rect x="170" y="253" width="138" height="96" rx="9" fill="#dff5ee"/>
+<text x="239" y="300" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#006c58" font-weight="700">40</text>
+<text x="239" y="329" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#006c58" font-weight="400">69,0%</text>
+<rect x="316" y="253" width="138" height="96" rx="9" fill="#ffebe0"/>
+<text x="385" y="300" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#a34220" font-weight="700">18</text>
+<text x="385" y="329" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#a34220" font-weight="400">31,0%</text>
+<text x="46" y="412" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#183248" font-weight="600">Гидравлика</text>
+<rect x="170" y="357" width="138" height="96" rx="9" fill="#ffebe0"/>
+<text x="239" y="404" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#a34220" font-weight="700">13</text>
+<text x="239" y="433" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#a34220" font-weight="400">22,4%</text>
+<rect x="316" y="357" width="138" height="96" rx="9" fill="#dff5ee"/>
+<text x="385" y="404" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#006c58" font-weight="700">45</text>
+<text x="385" y="433" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#006c58" font-weight="400">77,6%</text>
+<text x="249" y="500" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#183248" font-weight="600">Ошибок 31 из 116</text>
+<rect x="482" y="135" width="417" height="66" rx="9" fill="#103244"/>
+<text x="499" y="176" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#ffffff" font-weight="600">Только общий план</text>
+<text x="882" y="176" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#ffffff" font-weight="700">81,9%</text>
+<text x="492" y="236" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#526879" font-weight="400">Эталон</text>
+<text x="681" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#183248" font-weight="600">Ответ П</text>
+<text x="827" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#183248" font-weight="600">Ответ Г</text>
+<text x="488" y="308" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#183248" font-weight="600">Пневматика</text>
+<rect x="612" y="253" width="138" height="96" rx="9" fill="#dff5ee"/>
+<text x="681" y="300" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#006c58" font-weight="700">44</text>
+<text x="681" y="329" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#006c58" font-weight="400">75,9%</text>
+<rect x="758" y="253" width="138" height="96" rx="9" fill="#ffebe0"/>
+<text x="827" y="300" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#a34220" font-weight="700">14</text>
+<text x="827" y="329" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#a34220" font-weight="400">24,1%</text>
+<text x="488" y="412" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#183248" font-weight="600">Гидравлика</text>
+<rect x="612" y="357" width="138" height="96" rx="9" fill="#ffebe0"/>
+<text x="681" y="404" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#a34220" font-weight="700">7</text>
+<text x="681" y="433" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#a34220" font-weight="400">12,1%</text>
+<rect x="758" y="357" width="138" height="96" rx="9" fill="#dff5ee"/>
+<text x="827" y="404" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#006c58" font-weight="700">51</text>
+<text x="827" y="433" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#006c58" font-weight="400">87,9%</text>
+<text x="691" y="500" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#183248" font-weight="600">Ошибок 21 из 116</text>
+<rect x="924" y="135" width="417" height="66" rx="9" fill="#006c58"/>
+<text x="941" y="176" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#ffffff" font-weight="600">С поиском привода</text>
+<text x="1324" y="176" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#ffffff" font-weight="700">83,6%</text>
+<text x="934" y="236" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#526879" font-weight="400">Эталон</text>
+<text x="1123" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#183248" font-weight="600">Ответ П</text>
+<text x="1269" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#183248" font-weight="600">Ответ Г</text>
+<text x="930" y="308" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#183248" font-weight="600">Пневматика</text>
+<rect x="1054" y="253" width="138" height="96" rx="9" fill="#dff5ee"/>
+<text x="1123" y="300" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#006c58" font-weight="700">46</text>
+<text x="1123" y="329" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#006c58" font-weight="400">79,3%</text>
+<rect x="1200" y="253" width="138" height="96" rx="9" fill="#ffebe0"/>
+<text x="1269" y="300" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#a34220" font-weight="700">12</text>
+<text x="1269" y="329" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#a34220" font-weight="400">20,7%</text>
+<text x="930" y="412" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#183248" font-weight="600">Гидравлика</text>
+<rect x="1054" y="357" width="138" height="96" rx="9" fill="#ffebe0"/>
+<text x="1123" y="404" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#a34220" font-weight="700">7</text>
+<text x="1123" y="433" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#a34220" font-weight="400">12,1%</text>
+<rect x="1200" y="357" width="138" height="96" rx="9" fill="#dff5ee"/>
+<text x="1269" y="404" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#006c58" font-weight="700">51</text>
+<text x="1269" y="433" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#006c58" font-weight="400">87,9%</text>
+<text x="1133" y="500" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#006c58" font-weight="600">Ошибок 19 из 116</text>
+<line x1="40" y1="561" x2="1340" y2="561" stroke="#d6e0e5" stroke-width="1"/>
+<text x="40" y="587" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#526879" font-weight="400">П — пневматический прижим, Г — гидравлический. Проценты указаны внутри строки. Оранжевые ячейки показывают ошибки.</text>
+<text x="40" y="613" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#526879" font-weight="400">Рамки определялись автоматически. Каждая фотография имеет одинаковый вес. Ручные вырезки при классификации не использованы.</text>
+</svg>

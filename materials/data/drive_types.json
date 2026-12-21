@@ -1,0 +1,2863 @@
+{
+ "ext_001": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P",
+   "?"
+  ]
+ },
+ "ext_002": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "ext_003": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "ext_004": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "ext_005": {
+  "basis": "machine",
+  "tags": [
+   "P"
+  ]
+ },
+ "ext_006": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "?"
+  ]
+ },
+ "ext_007": {
+  "basis": "machine",
+  "tags": [
+   "P"
+  ]
+ },
+ "ext_008": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "ext_009": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "ext_014": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "ext_015": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "ext_019": {
+  "basis": "machine",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "ext_020": {
+  "basis": "machine",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "ext_021": {
+  "basis": "machine",
+  "tags": [
+   "H",
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "ext_022": {
+  "basis": "machine",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "ext_023": {
+  "basis": "machine",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "ext_031": {
+  "basis": "machine",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "more_008": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "p0a": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "p11a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "p51d": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P",
+   "P"
+  ]
+ },
+ "p69b": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "?"
+  ]
+ },
+ "h4a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "h4d": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "h7a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "h20a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "b12a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "b12b": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "b13g": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "b37a": {
+  "basis": "machine",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "b40d": {
+  "basis": "machine",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "b108a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "b124a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "b124c": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "b125a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "c36b": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "c36c": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "c36g": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "c38a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "c38b": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "c43a": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "c43d": {
+  "basis": "machine",
+  "tags": [
+   "P"
+  ]
+ },
+ "c91a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "e114a": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "c126a": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "c126b": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "c126c": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "c127b": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "c135a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "d26a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "d76a": {
+  "basis": "machine",
+  "tags": [
+   "H"
+  ]
+ },
+ "d76b": {
+  "basis": "machine",
+  "tags": [
+   "H"
+  ]
+ },
+ "f32a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "f32b": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "g12c": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "g12d": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "g52a": {
+  "basis": "machine",
+  "tags": [
+   "P"
+  ]
+ },
+ "g67a": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P",
+   "P",
+   "P",
+   "P",
+   "P",
+   "P",
+   "P"
+  ]
+ },
+ "g72a": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "g72e": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "g72f": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "g99a": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P",
+   "P"
+  ]
+ },
+ "g101c": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "k14a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "k14e": {
+  "basis": "machine",
+  "tags": [
+   "H"
+  ]
+ },
+ "k14f": {
+  "basis": "machine",
+  "tags": [
+   "H"
+  ]
+ },
+ "k14g": {
+  "basis": "machine",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "k29a": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "k109g": {
+  "basis": "machine",
+  "tags": [
+   "H"
+  ]
+ },
+ "k110d": {
+  "basis": "machine",
+  "tags": [
+   "H"
+  ]
+ },
+ "j103a": {
+  "basis": "machine",
+  "tags": [
+   "H"
+  ]
+ },
+ "n33a": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P",
+   "?"
+  ]
+ },
+ "n41a": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "n50b": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P",
+   "?"
+  ]
+ },
+ "n50c": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P",
+   "?"
+  ]
+ },
+ "n50d": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P",
+   "?"
+  ]
+ },
+ "n52a": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P",
+   "?"
+  ]
+ },
+ "n53a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "n56a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "n58a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "n58b": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "n58d": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "n60b": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "n63a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "n63b": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "n63d": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "n88b": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "n102a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "n102e": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "q23b": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "q23c": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "q23d": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "q23e": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "r56c": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "r56d": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "r116b": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "u8a": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "u41a": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "w8b": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "w10a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "w10b": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "w10c": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "w10d": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "w10e": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "w83d": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "w83f": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "w90d": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "w96f": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "q43a": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "q43c": {
+  "basis": "machine",
+  "tags": [
+   "P"
+  ]
+ },
+ "r29c": {
+  "basis": "machine",
+  "tags": [
+   "H"
+  ]
+ },
+ "r35f": {
+  "basis": "machine",
+  "tags": [
+   "H"
+  ]
+ },
+ "r70d": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "fresh_a4a": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P",
+   "?"
+  ]
+ },
+ "fresh_a4c": {
+  "basis": "machine",
+  "tags": [
+   "P"
+  ]
+ },
+ "fresh_g11b": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "fresh_b12d": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "extra_001": {
+  "basis": "component",
+  "tags": [
+   "H",
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "extra_002": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "extra_003": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "extra_004": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "extra_005": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "extra_006": {
+  "basis": "component",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "extra_007": {
+  "basis": "component",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "extra_008": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "extra_009": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "extra_010": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "extra_011": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "extra_012": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "extra_013": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "extra_014": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "extra_015": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "extra_016": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "extra_017": {
+  "basis": "component",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "extra_018": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "extra_019": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "extra_020": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "extra_021": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "extra_022": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "extra_023": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "extra_024": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "ext_055": {
+  "basis": "component",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "ext_056": {
+  "basis": "component",
+  "tags": [
+   "P",
+   "P",
+   "P"
+  ]
+ },
+ "ext_057": {
+  "basis": "component",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "ext_058": {
+  "basis": "component",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "ext_059": {
+  "basis": "component",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "ext_060": {
+  "basis": "component",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "ext_061": {
+  "basis": "component",
+  "tags": [
+   "P",
+   "P",
+   "P",
+   "P"
+  ]
+ },
+ "ext_062": {
+  "basis": "component",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "ext_063": {
+  "basis": "component",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "ext_064": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "ext_065": {
+  "basis": "component",
+  "tags": [
+   "P",
+   "P",
+   "P"
+  ]
+ },
+ "ext_066": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "ext_067": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "ext_068": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "ext_069": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "ext_070": {
+  "basis": "component",
+  "tags": [
+   "P",
+   "P",
+   "P",
+   "P",
+   "P"
+  ]
+ },
+ "ext_071": {
+  "basis": "component",
+  "tags": [
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "ext_072": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "ext_073": {
+  "basis": "component",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "ext_074": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "ext_075": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "ext_076": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "ext_077": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "ext_078": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "ext_079": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "ext_080": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "ext_082": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "ext_083": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "ext_084": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "s30a": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "s30c": {
+  "basis": "component",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "s36c": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "s39a": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "s39b": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "s39c": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "s78b": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "s78c": {
+  "basis": "component",
+  "tags": [
+   "H",
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "s78d": {
+  "basis": "component",
+  "tags": [
+   "H",
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "s79b": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "s79d": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "s84a": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "s84b": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "s90c": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "s91a": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "s91c": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "s91d": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "s98a": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "s98b": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "s98d": {
+  "basis": "component",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "s99a": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "s101a": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "s102a": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "s103c": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "s104a": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "s104c": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "s105a": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "s105c": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "s107b": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "v0c": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v0e": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v6c": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v8c": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v20a": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "v20d": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "v20f": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "v26c": {
+  "basis": "component",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "v26d": {
+  "basis": "component",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "v26e": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v26f": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v27b": {
+  "basis": "component",
+  "tags": [
+   "P",
+   "P",
+   "P",
+   "P"
+  ]
+ },
+ "v27c": {
+  "basis": "component",
+  "tags": [
+   "P",
+   "P",
+   "P"
+  ]
+ },
+ "v53a": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v53b": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v58b": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v59a": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v59d": {
+  "basis": "component",
+  "tags": [
+   "P",
+   "P",
+   "P",
+   "P",
+   "P",
+   "P"
+  ]
+ },
+ "v59f": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v73a": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v73b": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v73c": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v75a": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v75b": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v75c": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v75f": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v76b": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v76c": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v76d": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v76f": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v78a": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v78d": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "v78e": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "y4d": {
+  "basis": "component",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "y13a": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "y16c": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "y22a": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "y22b": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "y24e": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "y24f": {
+  "basis": "component",
+  "tags": [
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "y28b": {
+  "basis": "component",
+  "tags": [
+   "H",
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "y28c": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "y29e": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "y29f": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "y30b": {
+  "basis": "component",
+  "tags": [
+   "H",
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "y30c": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "y30e": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "y32a": {
+  "basis": "component",
+  "tags": [
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "y32b": {
+  "basis": "component",
+  "tags": [
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "y34c": {
+  "basis": "component",
+  "tags": [
+   "H"
+  ]
+ },
+ "y39a": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "y39c": {
+  "basis": "component",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "y53b": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "y53e": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "y53f": {
+  "basis": "component",
+  "tags": [
+   "P"
+  ]
+ },
+ "15s7c": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "15s7d": {
+  "basis": "mounted",
+  "tags": [
+   "?",
+   "?",
+   "?"
+  ]
+ },
+ "16s15e": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "17s0a": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "17s0b": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "17s0c": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "17s0d": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "17s0e": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "17s11c": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "P",
+   "P"
+  ]
+ },
+ "17s12b": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "P",
+   "P",
+   "P"
+  ]
+ },
+ "18s5a": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "18s5c": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "18s5g": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "18s8a": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "18s9c": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "?"
+  ]
+ },
+ "31s2c": {
+  "basis": "mounted",
+  "tags": [
+   "?",
+   "?"
+  ]
+ },
+ "31s2d": {
+  "basis": "mounted",
+  "tags": [
+   "?",
+   "?"
+  ]
+ },
+ "33s4c": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "33s4d": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "5s17a": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "18s10a": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "18s10d": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "18s15f": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "18s17a": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "18s17f": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "18s17g": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "18s18c": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "19s7a": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "?"
+  ]
+ },
+ "19s7b": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "?"
+  ]
+ },
+ "19s8b": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "19s14b": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "19s14c": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "19s18c": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "20s2a": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H",
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "20s12g": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "25s14b": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "25s14e": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "25s14f": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "25s14g": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "old1342": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "old216": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "old711": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "P",
+   "?"
+  ]
+ },
+ "old670": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "P",
+   "P"
+  ]
+ },
+ "old671": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "P",
+   "P",
+   "P"
+  ]
+ },
+ "old174": {
+  "basis": "mounted",
+  "tags": [
+   "?",
+   "?"
+  ]
+ },
+ "old920": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "old756": {
+  "basis": "mounted",
+  "tags": [
+   "?",
+   "?"
+  ]
+ },
+ "old918": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "old922": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "old1447": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "old926": {
+  "basis": "mounted",
+  "tags": [
+   "?",
+   "?"
+  ]
+ },
+ "old921": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "old1819": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "P",
+   "P",
+   "P",
+   "P",
+   "P"
+  ]
+ },
+ "old669": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "old1238": {
+  "basis": "mounted",
+  "tags": [
+   "?",
+   "?",
+   "?"
+  ]
+ },
+ "old173": {
+  "basis": "mounted",
+  "tags": [
+   "?",
+   "?"
+  ]
+ },
+ "old1233": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "old754": {
+  "basis": "mounted",
+  "tags": [
+   "?",
+   "?",
+   "?",
+   "?"
+  ]
+ },
+ "old1446": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "old1893": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "old753": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "old137": {
+  "basis": "mounted",
+  "tags": [
+   "?",
+   "?",
+   "?"
+  ]
+ },
+ "old1899": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "old141": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "old1257": {
+  "basis": "mounted",
+  "tags": [
+   "?",
+   "?"
+  ]
+ },
+ "old625": {
+  "basis": "mounted",
+  "tags": [
+   "?",
+   "?"
+  ]
+ },
+ "old674": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "old622": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "58s0c": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "?"
+  ]
+ },
+ "58s0d": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "58s0g": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "58s3c": {
+  "basis": "mounted",
+  "tags": [
+   "?",
+   "?"
+  ]
+ },
+ "58s3g": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "60s0a": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "60s12c": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "60s12d": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "?"
+  ]
+ },
+ "60s12e": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "60s12f": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "?"
+  ]
+ },
+ "60s15a": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "61s1a": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "61s1b": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "61s4a": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "?"
+  ]
+ },
+ "61s4c": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "61s4g": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "61s5d": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "61s9d": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "62s18b": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "62s18c": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "62s18d": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "62s18e": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "?"
+  ]
+ },
+ "63s2f": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "63s15c": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "63s15d": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "P",
+   "P"
+  ]
+ },
+ "64s15a": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "66s6c": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "66s7b": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "66s11b": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "66s15e": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "66s15f": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "67s7a": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "67s7e": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "67s11c": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "69s11e": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "41s11c": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "93s4c": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "113s16a": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "96s11a": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "96s11c": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "102s10e": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "102s10f": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "102s10g": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "138s4a": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "139s8a": {
+  "basis": "machine",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "139s8e": {
+  "basis": "machine",
+  "tags": [
+   "P"
+  ]
+ },
+ "old1761": {
+  "basis": "machine",
+  "tags": [
+   "?"
+  ]
+ },
+ "121s3a": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "121s3d": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "126s0b": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "126s0c": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "126s0d": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "126s0e": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "126s12b": {
+  "basis": "mounted",
+  "tags": [
+   "?",
+   "?",
+   "?"
+  ]
+ },
+ "126s13a": {
+  "basis": "mounted",
+  "tags": [
+   "?",
+   "?",
+   "?",
+   "?"
+  ]
+ },
+ "126s16c": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "127s6b": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H",
+   "H",
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "127s6g": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H",
+   "H",
+   "H",
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "128s2a": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "?"
+  ]
+ },
+ "128s2c": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "128s6c": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "?"
+  ]
+ },
+ "128s15a": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "128s15d": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "129s5b": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "?"
+  ]
+ },
+ "129s11a": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "?"
+  ]
+ },
+ "129s11c": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "?"
+  ]
+ },
+ "129s11e": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "?"
+  ]
+ },
+ "129s11f": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "129s16a": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "129s16b": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "129s18a": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "?"
+  ]
+ },
+ "old1309": {
+  "basis": "mounted",
+  "tags": [
+   "P",
+   "P"
+  ]
+ },
+ "old2163": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "old2185": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "old1618": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "old726": {
+  "basis": "mounted",
+  "tags": [
+   "?",
+   "?"
+  ]
+ },
+ "64s18f": {
+  "basis": "mounted",
+  "tags": [
+   "?",
+   "?",
+   "?"
+  ]
+ },
+ "46s0e": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "60s15b": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "46s10a": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "46s10c": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "67s11f": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "59s11e": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "old2246": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "66s11c": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "66s7d": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "old2251": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "old1974": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "89s5c": {
+  "basis": "mounted",
+  "tags": [
+   "?",
+   "?"
+  ]
+ },
+ "66s9b": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "67s11a": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "19s6g": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "118s6b": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "66s7f": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "old2254": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "18s5d": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "59s11d": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "old1875": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "118s11d": {
+  "basis": "mounted",
+  "tags": [
+   "P"
+  ]
+ },
+ "66s11f": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "20s9a": {
+  "basis": "mounted",
+  "tags": [
+   "H"
+  ]
+ },
+ "66s11d": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "old1739": {
+  "basis": "mounted",
+  "tags": [
+   "H",
+   "H"
+  ]
+ },
+ "old526": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "old542": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "old335": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "41s5d": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "old516": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "old809": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "58s7b": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "32s8f": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ },
+ "119s0b": {
+  "basis": "mounted",
+  "tags": [
+   "?"
+  ]
+ }
+}
