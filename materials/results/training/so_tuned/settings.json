@@ -1,9 +1,0 @@
-{
- "cache": "so_cache",
- "out": "so_tuned",
- "seed": 1818,
- "epochs": 7,
- "batch": 12,
- "lr": 1.1e-05,
- "repeats": 3
-}

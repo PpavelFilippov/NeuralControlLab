@@ -1,0 +1,10 @@
+Модель,Верно из 100
+AlexNet,77
+DenseNet201,74
+MobileNetV3 Small,77
+ResNet50,70
+Swin-T,76
+DINOv2 Large,76
+SigLIP 2 So400m,74
+Perception Encoder,72
+Три сети,82

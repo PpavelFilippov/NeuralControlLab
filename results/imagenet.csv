@@ -1,0 +1,501 @@
+Модель,id,ImageNet,"Уверенность, %"
+AlexNet,84s10d,missile,7.948452979326248
+AlexNet,k49b,lumbermill,65.98492860794067
+AlexNet,k54c,passenger car,10.364846885204315
+AlexNet,r26b,oscilloscope,11.910001933574677
+AlexNet,b12b,crane,15.25028944015503
+AlexNet,b125a,desk,16.67248159646988
+AlexNet,n58b,espresso maker,48.46363961696625
+AlexNet,84s10a,oscilloscope,15.018674731254578
+AlexNet,fresh_a4a,switch,20.72853446006775
+AlexNet,229s4e,carpenter's kit,18.60543191432953
+AlexNet,j20b,amphibian,16.23741239309311
+AlexNet,48s6a,forklift,56.69391751289368
+AlexNet,d76a,tank,11.327458173036575
+AlexNet,ext_030,crane,33.19220542907715
+AlexNet,r26c,thresher,11.133774369955063
+AlexNet,n102a,power drill,49.52393174171448
+AlexNet,186s17a,radio,44.958674907684326
+AlexNet,ext_046,lumbermill,14.082400500774384
+AlexNet,ext_015,revolver,27.0027756690979
+AlexNet,c43c,lumbermill,7.073113322257996
+AlexNet,ext_054,espresso maker,62.98975944519043
+AlexNet,u52a,pencil box,16.58128648996353
+AlexNet,139s8e,pool table,14.284789562225342
+AlexNet,ext_040,photocopier,39.13050293922424
+AlexNet,n58a,gas pump,10.766154527664185
+AlexNet,field_j115a,rifle,14.645785093307495
+AlexNet,field_c121a,photocopier,20.705945789813995
+AlexNet,ext_001,safe,22.617557644844055
+AlexNet,ext_003,lab coat,20.880670845508575
+AlexNet,k109a,forklift,34.29727554321289
+AlexNet,150s12f,lumbermill,16.13389551639557
+AlexNet,k54b,recreational vehicle,38.537049293518066
+AlexNet,n50c,sewing machine,26.52888596057892
+AlexNet,fresh_a4c,sewing machine,26.70435607433319
+AlexNet,field_1r8c,mailbag,12.220265716314316
+AlexNet,g72e,forklift,41.31652116775513
+AlexNet,48s9c,oscilloscope,28.749826550483704
+AlexNet,138s4a,jeep,8.704907447099686
+AlexNet,c126a,sewing machine,6.149371713399887
+AlexNet,w8b,desk,47.22277224063873
+AlexNet,k58g,turnstile,8.711697906255722
+AlexNet,96s11a,photocopier,82.83381462097168
+AlexNet,143s16c,trailer truck,11.17691844701767
+AlexNet,fresh_g11a,printer,21.354129910469055
+AlexNet,h7a,photocopier,60.66429018974304
+AlexNet,ext_009,half track,9.906673431396484
+AlexNet,r26a,lumbermill,10.848484188318253
+AlexNet,45s1c,balance beam,24.41098988056183
+AlexNet,ext_028,barometer,14.135801792144775
+AlexNet,153s9a,projector,43.011730909347534
+AlexNet,b108a,printer,42.10447669029236
+AlexNet,g72f,harvester,46.247655153274536
+AlexNet,186s4a,fountain pen,27.26910412311554
+AlexNet,fresh_g11b,traffic light,43.10805797576904
+AlexNet,r70d,photocopier,70.25875449180603
+AlexNet,ext_029,projector,41.157424449920654
+AlexNet,k14g,refrigerator,11.858589947223663
+AlexNet,151s14g,ashcan,9.807238727807999
+AlexNet,k58a,photocopier,12.238549441099167
+AlexNet,w10e,sewing machine,58.881813287734985
+AlexNet,84s10e,electric fan,11.822019517421722
+AlexNet,w10b,desk,46.41208350658417
+AlexNet,b1b,printer,21.284596621990204
+AlexNet,102s10f,photocopier,12.159103155136108
+AlexNet,q88b,cannon,12.879495322704315
+AlexNet,147s0a,forklift,76.19389295578003
+AlexNet,c43a,pool table,64.21284675598145
+AlexNet,k110d,harvester,30.214574933052063
+AlexNet,c38d,thresher,15.092656016349792
+AlexNet,n63a,turnstile,26.890939474105835
+AlexNet,b13g,guillotine,36.46972179412842
+AlexNet,w96f,barbell,27.265870571136475
+AlexNet,150s12c,streetcar,68.87840628623962
+AlexNet,g99a,forklift,55.54404854774475
+AlexNet,ext_002,toaster,12.620176374912262
+AlexNet,206s1c,lumbermill,17.895150184631348
+AlexNet,204s7a,forklift,42.064839601516724
+AlexNet,k54d,rotisserie,8.005444705486298
+AlexNet,r29c,garbage truck,40.03499746322632
+AlexNet,g72a,half track,35.351917147636414
+AlexNet,49s0c,forklift,8.144626766443253
+AlexNet,279s1a,desk,28.703227639198303
+AlexNet,ext_044,rotisserie,13.508760929107666
+AlexNet,ext_052,tape player,13.671451807022095
+AlexNet,86s6b,scabbard,10.84253266453743
+AlexNet,196s3d,barber chair,13.335807621479034
+AlexNet,150s7c,carpenter's kit,17.853842675685883
+AlexNet,150s11h,missile,9.266860038042068
+AlexNet,49s0a,oil filter,30.579566955566406
+AlexNet,ext_043,racer,14.498694241046906
+AlexNet,154s13b,loudspeaker,16.014209389686584
+AlexNet,86s13a,bobsled,10.73993667960167
+AlexNet,267s12a,rotisserie,87.4305784702301
+AlexNet,ext_051,photocopier,84.67682003974915
+AlexNet,220s0b,carpenter's kit,38.662680983543396
+AlexNet,h4a,sewing machine,74.01659488677979
+AlexNet,116s14a,rotisserie,32.433927059173584
+AlexNet,166s11c,stove,22.464297711849213
+AlexNet,h20a,power drill,24.784094095230103
+AlexNet,q43c,oscilloscope,10.319726169109344
+DenseNet201,84s10d,forklift,77.95296907424927
+DenseNet201,k49b,lumbermill,21.549807488918304
+DenseNet201,k54c,lumbermill,79.72515225410461
+DenseNet201,r26b,harvester,30.71538209915161
+DenseNet201,b12b,power drill,36.18761897087097
+DenseNet201,b125a,sewing machine,45.113199949264526
+DenseNet201,n58b,printer,42.969632148742676
+DenseNet201,84s10a,scale,28.20824682712555
+DenseNet201,fresh_a4a,guillotine,83.64662528038025
+DenseNet201,229s4e,thresher,17.43914633989334
+DenseNet201,j20b,reel,33.62358808517456
+DenseNet201,48s6a,lumbermill,88.68107199668884
+DenseNet201,d76a,harvester,46.08335196971893
+DenseNet201,ext_030,cannon,27.458682656288147
+DenseNet201,r26c,thresher,74.34837818145752
+DenseNet201,n102a,projector,31.147217750549316
+DenseNet201,186s17a,radio,31.37751817703247
+DenseNet201,ext_046,projectile,41.21282994747162
+DenseNet201,ext_015,projector,36.73238754272461
+DenseNet201,c43c,thresher,32.79542028903961
+DenseNet201,ext_054,cannon,32.37467706203461
+DenseNet201,u52a,stretcher,76.46631002426147
+DenseNet201,139s8e,stretcher,50.489187240600586
+DenseNet201,ext_040,stretcher,68.81240606307983
+DenseNet201,n58a,cash machine,32.92661905288696
+DenseNet201,field_j115a,projector,26.481527090072632
+DenseNet201,field_c121a,printer,79.1752576828003
+DenseNet201,ext_001,guillotine,49.3993878364563
+DenseNet201,ext_003,washer,32.42573142051697
+DenseNet201,k109a,thresher,66.5906012058258
+DenseNet201,150s12f,harvester,72.6813554763794
+DenseNet201,k54b,thresher,46.179237961769104
+DenseNet201,n50c,rotisserie,16.112852096557617
+DenseNet201,fresh_a4c,snowplow,24.65936243534088
+DenseNet201,field_1r8c,plow,28.0269056558609
+DenseNet201,g72e,lumbermill,35.815268754959106
+DenseNet201,48s9c,thresher,75.55294632911682
+DenseNet201,138s4a,oscilloscope,55.70001006126404
+DenseNet201,c126a,paper towel,41.95166528224945
+DenseNet201,w8b,photocopier,74.15261268615723
+DenseNet201,k58g,thresher,69.8244035243988
+DenseNet201,96s11a,photocopier,70.8278238773346
+DenseNet201,143s16c,lumbermill,77.28637456893921
+DenseNet201,fresh_g11a,rotisserie,76.6836166381836
+DenseNet201,h7a,guillotine,75.56047439575195
+DenseNet201,ext_009,stretcher,89.33911919593811
+DenseNet201,r26a,thresher,43.87463927268982
+DenseNet201,45s1c,stretcher,26.392453908920288
+DenseNet201,ext_028,freight car,35.08545160293579
+DenseNet201,153s9a,projector,27.368533611297607
+DenseNet201,b108a,photocopier,89.91783857345581
+DenseNet201,g72f,harvester,70.14641165733337
+DenseNet201,186s4a,space bar,12.601041793823242
+DenseNet201,fresh_g11b,space heater,50.005513429641724
+DenseNet201,r70d,printer,74.05773997306824
+DenseNet201,ext_029,harvester,17.266911268234253
+DenseNet201,k14g,thresher,24.965016543865204
+DenseNet201,151s14g,harvester,37.98334002494812
+DenseNet201,k58a,thresher,50.978606939315796
+DenseNet201,w10e,printer,19.571146368980408
+DenseNet201,84s10e,gas pump,20.0199156999588
+DenseNet201,w10b,printer,64.74640369415283
+DenseNet201,b1b,rotisserie,29.767724871635437
+DenseNet201,102s10f,guillotine,35.29512584209442
+DenseNet201,q88b,lumbermill,26.57368779182434
+DenseNet201,147s0a,thresher,84.94178056716919
+DenseNet201,c43a,thresher,23.335886001586914
+DenseNet201,k110d,thresher,36.873218417167664
+DenseNet201,c38d,thresher,42.26124286651611
+DenseNet201,n63a,guillotine,21.062476933002472
+DenseNet201,b13g,rotisserie,31.09893798828125
+DenseNet201,w96f,power drill,13.070853054523468
+DenseNet201,150s12c,lumbermill,72.46738076210022
+DenseNet201,g99a,forklift,39.41183090209961
+DenseNet201,ext_002,paper towel,87.45986223220825
+DenseNet201,206s1c,rotisserie,33.37017595767975
+DenseNet201,204s7a,dumbbell,33.365148305892944
+DenseNet201,k54d,printer,22.915072739124298
+DenseNet201,r29c,garbage truck,34.809085726737976
+DenseNet201,g72a,projector,93.64185929298401
+DenseNet201,49s0c,lumbermill,60.66857576370239
+DenseNet201,279s1a,sewing machine,78.73432636260986
+DenseNet201,ext_044,stretcher,79.99520897865295
+DenseNet201,ext_052,sewing machine,65.42243957519531
+DenseNet201,86s6b,stretcher,34.62364077568054
+DenseNet201,196s3d,thresher,33.00650417804718
+DenseNet201,150s7c,carpenter's kit,34.79340672492981
+DenseNet201,150s11h,thresher,39.158037304878235
+DenseNet201,49s0a,disk brake,29.50647473335266
+DenseNet201,ext_043,shopping cart,50.23055076599121
+DenseNet201,154s13b,switch,53.830474615097046
+DenseNet201,86s13a,lumbermill,20.635424554347992
+DenseNet201,267s12a,rotisserie,99.79704022407532
+DenseNet201,ext_051,photocopier,97.85082340240479
+DenseNet201,220s0b,guillotine,56.33336901664734
+DenseNet201,h4a,projector,49.58060383796692
+DenseNet201,116s14a,rotisserie,99.97163414955139
+DenseNet201,166s11c,rotisserie,46.66653275489807
+DenseNet201,h20a,dumbbell,15.571445226669312
+DenseNet201,q43c,monitor,30.782386660575867
+MobileNetV3 Small,84s10d,barbell,15.932752192020416
+MobileNetV3 Small,k49b,lumbermill,85.89866757392883
+MobileNetV3 Small,k54c,lumbermill,30.274397134780884
+MobileNetV3 Small,r26b,harvester,38.35919201374054
+MobileNetV3 Small,b12b,steel drum,29.1934996843338
+MobileNetV3 Small,b125a,photocopier,62.165749073028564
+MobileNetV3 Small,n58b,printer,28.767234086990356
+MobileNetV3 Small,84s10a,electric fan,13.409757614135742
+MobileNetV3 Small,fresh_a4a,sewing machine,30.608844757080078
+MobileNetV3 Small,229s4e,space bar,33.974358439445496
+MobileNetV3 Small,j20b,plow,32.03024864196777
+MobileNetV3 Small,48s6a,lumbermill,48.58172833919525
+MobileNetV3 Small,d76a,harvester,13.218866288661957
+MobileNetV3 Small,ext_030,cannon,65.54983854293823
+MobileNetV3 Small,r26c,oxygen mask,45.62515914440155
+MobileNetV3 Small,n102a,printer,54.98088002204895
+MobileNetV3 Small,186s17a,printer,64.24123644828796
+MobileNetV3 Small,ext_046,thresher,43.69167387485504
+MobileNetV3 Small,ext_015,espresso maker,35.462504625320435
+MobileNetV3 Small,c43c,harvester,17.059612274169922
+MobileNetV3 Small,ext_054,espresso maker,32.46157467365265
+MobileNetV3 Small,u52a,printer,35.66969037055969
+MobileNetV3 Small,139s8e,rifle,25.194936990737915
+MobileNetV3 Small,ext_040,stretcher,34.7201943397522
+MobileNetV3 Small,n58a,printer,27.796173095703125
+MobileNetV3 Small,field_j115a,projector,22.21011370420456
+MobileNetV3 Small,field_c121a,printer,55.31200170516968
+MobileNetV3 Small,ext_001,safe,51.967889070510864
+MobileNetV3 Small,ext_003,plunger,33.788853883743286
+MobileNetV3 Small,k109a,forklift,42.68816113471985
+MobileNetV3 Small,150s12f,lumbermill,43.17445755004883
+MobileNetV3 Small,k54b,guillotine,24.981264770030975
+MobileNetV3 Small,n50c,sewing machine,49.131885170936584
+MobileNetV3 Small,fresh_a4c,missile,30.105486512184143
+MobileNetV3 Small,field_1r8c,bow,18.853051960468292
+MobileNetV3 Small,g72e,assault rifle,9.498528391122818
+MobileNetV3 Small,48s9c,harvester,43.44990849494934
+MobileNetV3 Small,138s4a,espresso maker,25.530624389648438
+MobileNetV3 Small,c126a,rotisserie,33.89120399951935
+MobileNetV3 Small,w8b,file,30.24556338787079
+MobileNetV3 Small,k58g,thresher,12.379974126815796
+MobileNetV3 Small,96s11a,file,28.61444056034088
+MobileNetV3 Small,143s16c,forklift,37.40808367729187
+MobileNetV3 Small,fresh_g11a,toaster,22.720471024513245
+MobileNetV3 Small,h7a,photocopier,37.452271580696106
+MobileNetV3 Small,ext_009,stretcher,56.98390603065491
+MobileNetV3 Small,r26a,harvester,18.09663027524948
+MobileNetV3 Small,45s1c,flute,30.627527832984924
+MobileNetV3 Small,ext_028,forklift,41.249656677246094
+MobileNetV3 Small,153s9a,projector,56.11191391944885
+MobileNetV3 Small,b108a,photocopier,89.01490569114685
+MobileNetV3 Small,g72f,harvester,60.353195667266846
+MobileNetV3 Small,186s4a,rifle,13.082107901573181
+MobileNetV3 Small,fresh_g11b,guillotine,13.683834671974182
+MobileNetV3 Small,r70d,printer,71.21228575706482
+MobileNetV3 Small,ext_029,sewing machine,38.64190876483917
+MobileNetV3 Small,k14g,reel,62.207961082458496
+MobileNetV3 Small,151s14g,garbage truck,38.26311528682709
+MobileNetV3 Small,k58a,lumbermill,13.541994988918304
+MobileNetV3 Small,w10e,printer,35.05290448665619
+MobileNetV3 Small,84s10e,projector,31.691327691078186
+MobileNetV3 Small,w10b,printer,63.26727867126465
+MobileNetV3 Small,b1b,printer,47.932711243629456
+MobileNetV3 Small,102s10f,washer,36.22175753116608
+MobileNetV3 Small,q88b,projectile,37.44746446609497
+MobileNetV3 Small,147s0a,harvester,42.54588484764099
+MobileNetV3 Small,c43a,upright,64.5070493221283
+MobileNetV3 Small,k110d,harvester,40.790265798568726
+MobileNetV3 Small,c38d,parallel bars,75.12109875679016
+MobileNetV3 Small,n63a,photocopier,71.04775309562683
+MobileNetV3 Small,b13g,printer,57.7256441116333
+MobileNetV3 Small,w96f,projectile,9.690003097057343
+MobileNetV3 Small,150s12c,lumbermill,62.40265369415283
+MobileNetV3 Small,g99a,forklift,33.31524729728699
+MobileNetV3 Small,ext_002,rotisserie,58.560341596603394
+MobileNetV3 Small,206s1c,lumbermill,64.63057398796082
+MobileNetV3 Small,204s7a,typewriter keyboard,29.119959473609924
+MobileNetV3 Small,k54d,printer,19.311469793319702
+MobileNetV3 Small,r29c,forklift,24.049940705299377
+MobileNetV3 Small,g72a,projector,18.062546849250793
+MobileNetV3 Small,49s0c,projector,20.20716965198517
+MobileNetV3 Small,279s1a,desk,59.93387699127197
+MobileNetV3 Small,ext_044,rotisserie,72.90147542953491
+MobileNetV3 Small,ext_052,loudspeaker,49.344196915626526
+MobileNetV3 Small,86s6b,stretcher,11.151067167520523
+MobileNetV3 Small,196s3d,thresher,36.98050379753113
+MobileNetV3 Small,150s7c,carpenter's kit,32.70011246204376
+MobileNetV3 Small,150s11h,thresher,51.01692080497742
+MobileNetV3 Small,49s0a,projectile,43.20869743824005
+MobileNetV3 Small,ext_043,shopping cart,59.69315767288208
+MobileNetV3 Small,154s13b,loudspeaker,13.323226571083069
+MobileNetV3 Small,86s13a,fireboat,23.169949650764465
+MobileNetV3 Small,267s12a,rotisserie,99.15888905525208
+MobileNetV3 Small,ext_051,photocopier,54.25657629966736
+MobileNetV3 Small,220s0b,sewing machine,27.924084663391113
+MobileNetV3 Small,h4a,printer,42.879071831703186
+MobileNetV3 Small,116s14a,rotisserie,92.92840361595154
+MobileNetV3 Small,166s11c,printer,18.902479112148285
+MobileNetV3 Small,h20a,photocopier,49.786630272865295
+MobileNetV3 Small,q43c,oscilloscope,44.77994740009308
+ResNet50,84s10d,thresher,12.70381510257721
+ResNet50,k49b,harvester,12.57188618183136
+ResNet50,k54c,lumbermill,38.54190707206726
+ResNet50,r26b,lumbermill,14.926287531852722
+ResNet50,b12b,power drill,5.500843748450279
+ResNet50,b125a,guillotine,9.250477701425552
+ResNet50,n58b,printer,59.84370708465576
+ResNet50,84s10a,lumbermill,9.336646646261215
+ResNet50,fresh_a4a,safe,6.0920581221580505
+ResNet50,229s4e,sewing machine,10.436220467090607
+ResNet50,j20b,thresher,21.49393856525421
+ResNet50,48s6a,lumbermill,19.935242831707
+ResNet50,d76a,thresher,17.857076227664948
+ResNet50,ext_030,projectile,9.807359427213669
+ResNet50,r26c,thresher,24.93102252483368
+ResNet50,n102a,guillotine,19.826942682266235
+ResNet50,186s17a,guillotine,6.122692674398422
+ResNet50,ext_046,milk can,8.250583708286285
+ResNet50,ext_015,loudspeaker,6.11572340130806
+ResNet50,c43c,thresher,9.737661480903625
+ResNet50,ext_054,spotlight,8.257859200239182
+ResNet50,u52a,sewing machine,19.72796320915222
+ResNet50,139s8e,guillotine,12.998880445957184
+ResNet50,ext_040,lumbermill,16.22183322906494
+ResNet50,n58a,modem,11.786600202322006
+ResNet50,field_j115a,tank,15.430241823196411
+ResNet50,field_c121a,printer,10.491055995225906
+ResNet50,ext_001,file,8.244983851909637
+ResNet50,ext_003,espresso maker,5.546316877007484
+ResNet50,k109a,thresher,29.259386658668518
+ResNet50,150s12f,thresher,27.89227068424225
+ResNet50,k54b,thresher,23.941195011138916
+ResNet50,n50c,rotisserie,11.501318216323853
+ResNet50,fresh_a4c,recreational vehicle,17.320075631141663
+ResNet50,field_1r8c,plow,26.064971089363098
+ResNet50,g72e,rifle,7.2528161108493805
+ResNet50,48s9c,thresher,32.39103853702545
+ResNet50,138s4a,rotisserie,8.466798067092896
+ResNet50,c126a,paper towel,14.57454115152359
+ResNet50,w8b,printer,16.671167314052582
+ResNet50,k58g,lumbermill,29.78663146495819
+ResNet50,96s11a,sewing machine,10.846905410289764
+ResNet50,143s16c,lumbermill,26.991069316864014
+ResNet50,fresh_g11a,espresso maker,8.931288868188858
+ResNet50,h7a,guillotine,28.77204120159149
+ResNet50,ext_009,guillotine,5.644267424941063
+ResNet50,r26a,lumbermill,30.294471979141235
+ResNet50,45s1c,tripod,5.232864245772362
+ResNet50,ext_028,forklift,14.271442592144012
+ResNet50,153s9a,projector,9.450159221887589
+ResNet50,b108a,photocopier,35.87924838066101
+ResNet50,g72f,thresher,25.08651316165924
+ResNet50,186s4a,printer,16.538232564926147
+ResNet50,fresh_g11b,space heater,4.610329121351242
+ResNet50,r70d,printer,35.368332266807556
+ResNet50,ext_029,missile,3.0873922631144524
+ResNet50,k14g,thresher,24.36942458152771
+ResNet50,151s14g,cannon,12.625037133693695
+ResNet50,k58a,lumbermill,12.602929770946503
+ResNet50,w10e,printer,30.752405524253845
+ResNet50,84s10e,projector,11.122126877307892
+ResNet50,w10b,printer,42.87433624267578
+ResNet50,b1b,rotisserie,18.372195959091187
+ResNet50,102s10f,sewing machine,9.818615764379501
+ResNet50,q88b,lumbermill,3.692111372947693
+ResNet50,147s0a,thresher,16.764463484287262
+ResNet50,c43a,thresher,15.189938247203827
+ResNet50,k110d,thresher,33.112940192222595
+ResNet50,c38d,thresher,26.934480667114258
+ResNet50,n63a,guillotine,21.083015203475952
+ResNet50,b13g,guillotine,22.181880474090576
+ResNet50,w96f,oscilloscope,5.188906565308571
+ResNet50,150s12c,lumbermill,14.329691231250763
+ResNet50,g99a,forklift,12.498739361763
+ResNet50,ext_002,paper towel,18.884560465812683
+ResNet50,206s1c,lumbermill,28.782352805137634
+ResNet50,204s7a,printer,39.21658098697662
+ResNet50,k54d,printer,18.473008275032043
+ResNet50,r29c,garbage truck,10.983334481716156
+ResNet50,g72a,projector,10.436739772558212
+ResNet50,49s0c,lumbermill,17.537042498588562
+ResNet50,279s1a,sewing machine,41.961151361465454
+ResNet50,ext_044,printer,21.47391438484192
+ResNet50,ext_052,sewing machine,11.614073067903519
+ResNet50,86s6b,rain barrel,11.922378093004227
+ResNet50,196s3d,thresher,35.677140951156616
+ResNet50,150s7c,cash machine,3.495907410979271
+ResNet50,150s11h,harvester,13.951285183429718
+ResNet50,49s0a,disk brake,17.139780521392822
+ResNet50,ext_043,shopping cart,6.715882569551468
+ResNet50,154s13b,switch,38.85440528392792
+ResNet50,86s13a,oscilloscope,4.21563908457756
+ResNet50,267s12a,rotisserie,64.96585607528687
+ResNet50,ext_051,photocopier,26.95205807685852
+ResNet50,220s0b,sewing machine,14.434458315372467
+ResNet50,h4a,thresher,36.169037222862244
+ResNet50,116s14a,rotisserie,28.616920113563538
+ResNet50,166s11c,rotisserie,18.72817426919937
+ResNet50,h20a,printer,21.62073254585266
+ResNet50,q43c,turnstile,9.994618594646454
+Swin-T,84s10d,thresher,14.263160526752472
+Swin-T,k49b,thresher,29.339024424552917
+Swin-T,k54c,lumbermill,45.084214210510254
+Swin-T,r26b,harvester,59.772419929504395
+Swin-T,b12b,guillotine,20.605435967445374
+Swin-T,b125a,printer,16.155707836151123
+Swin-T,n58b,sewing machine,62.228792905807495
+Swin-T,84s10a,sewing machine,10.632000863552094
+Swin-T,fresh_a4a,safe,48.31428825855255
+Swin-T,229s4e,lumbermill,30.284413695335388
+Swin-T,j20b,thresher,22.198396921157837
+Swin-T,48s6a,lumbermill,71.37494683265686
+Swin-T,d76a,tow truck,23.264092206954956
+Swin-T,ext_030,cannon,14.370423555374146
+Swin-T,r26c,thresher,68.14713478088379
+Swin-T,n102a,sewing machine,66.323983669281
+Swin-T,186s17a,printer,66.93126559257507
+Swin-T,ext_046,lumbermill,63.3928120136261
+Swin-T,ext_015,projector,55.94157576560974
+Swin-T,c43c,missile,32.41072595119476
+Swin-T,ext_054,sewing machine,40.06485044956207
+Swin-T,u52a,rotisserie,26.845592260360718
+Swin-T,139s8e,guillotine,16.05711579322815
+Swin-T,ext_040,lumbermill,28.165674209594727
+Swin-T,n58a,safe,28.350478410720825
+Swin-T,field_j115a,projector,27.718013525009155
+Swin-T,field_c121a,printer,40.85754752159119
+Swin-T,ext_001,safe,48.38755130767822
+Swin-T,ext_003,lab coat,7.657013833522797
+Swin-T,k109a,guillotine,15.138348937034607
+Swin-T,150s12f,harvester,39.70012068748474
+Swin-T,k54b,harvester,19.97424066066742
+Swin-T,n50c,rotisserie,28.02944779396057
+Swin-T,fresh_a4c,can opener,32.437875866889954
+Swin-T,field_1r8c,plow,42.7416056394577
+Swin-T,g72e,lumbermill,59.9889874458313
+Swin-T,48s9c,thresher,58.79654884338379
+Swin-T,138s4a,rotisserie,73.0833113193512
+Swin-T,c126a,paper towel,48.047107458114624
+Swin-T,w8b,printer,34.91733372211456
+Swin-T,k58g,lumbermill,35.94824969768524
+Swin-T,96s11a,sewing machine,22.743606567382812
+Swin-T,143s16c,lumbermill,88.8465404510498
+Swin-T,fresh_g11a,rotisserie,41.30242168903351
+Swin-T,h7a,guillotine,69.7188675403595
+Swin-T,ext_009,printer,25.49465298652649
+Swin-T,r26a,thresher,23.050160706043243
+Swin-T,45s1c,printer,26.474663615226746
+Swin-T,ext_028,crane,54.35762405395508
+Swin-T,153s9a,cannon,22.06193059682846
+Swin-T,b108a,photocopier,77.29098200798035
+Swin-T,g72f,thresher,30.308499932289124
+Swin-T,186s4a,rifle,24.13192391395569
+Swin-T,fresh_g11b,rotisserie,63.23891282081604
+Swin-T,r70d,printer,74.69207048416138
+Swin-T,ext_029,oscilloscope,11.76387295126915
+Swin-T,k14g,thresher,56.90925717353821
+Swin-T,151s14g,forklift,18.57089251279831
+Swin-T,k58a,lumbermill,46.55654728412628
+Swin-T,w10e,printer,33.123478293418884
+Swin-T,84s10e,projector,43.518754839897156
+Swin-T,w10b,printer,52.30931043624878
+Swin-T,b1b,rotisserie,56.15220069885254
+Swin-T,102s10f,sewing machine,73.79117608070374
+Swin-T,q88b,printer,12.371058762073517
+Swin-T,147s0a,lumbermill,29.262754321098328
+Swin-T,c43a,lumbermill,34.01497304439545
+Swin-T,k110d,harvester,37.87420094013214
+Swin-T,c38d,lumbermill,34.38699245452881
+Swin-T,n63a,guillotine,59.11210775375366
+Swin-T,b13g,guillotine,43.28975975513458
+Swin-T,w96f,power drill,21.856170892715454
+Swin-T,150s12c,lumbermill,69.11224722862244
+Swin-T,g99a,lumbermill,16.178371012210846
+Swin-T,ext_002,toilet tissue,20.640891790390015
+Swin-T,206s1c,lumbermill,67.76570081710815
+Swin-T,204s7a,forklift,30.296018719673157
+Swin-T,k54d,harvester,16.386498510837555
+Swin-T,r29c,crane,32.90725350379944
+Swin-T,g72a,projector,67.1035647392273
+Swin-T,49s0c,lumbermill,54.44950461387634
+Swin-T,279s1a,sewing machine,90.78008532524109
+Swin-T,ext_044,printer,30.75762391090393
+Swin-T,ext_052,spotlight,14.080670475959778
+Swin-T,86s6b,dumbbell,10.480203479528427
+Swin-T,196s3d,thresher,40.60508906841278
+Swin-T,150s7c,gas pump,47.90172874927521
+Swin-T,150s11h,thresher,23.16865772008896
+Swin-T,49s0a,disk brake,18.608371913433075
+Swin-T,ext_043,stretcher,16.58797562122345
+Swin-T,154s13b,disk brake,19.348663091659546
+Swin-T,86s13a,sewing machine,41.07745885848999
+Swin-T,267s12a,rotisserie,93.6418354511261
+Swin-T,ext_051,photocopier,31.58220648765564
+Swin-T,220s0b,thresher,46.05838358402252
+Swin-T,h4a,thresher,28.560402989387512
+Swin-T,116s14a,rotisserie,72.00401425361633
+Swin-T,166s11c,stove,42.80777871608734
+Swin-T,h20a,sewing machine,55.05940914154053
+Swin-T,q43c,stretcher,43.791958689689636
